@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0b0f0c"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#26331f"/>
+  <rect width="960" height="42" rx="12" fill="#121a10"/>
+  <rect y="30" width="960" height="12" fill="#121a10"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#8b9a7d" font-size="13">ludusavi — Enhanced · 2 148 games detected</text>
+  <rect x="24" y="66" width="912" height="64" rx="10" fill="#111a10" stroke="#26331f"/>
+  <rect x="40" y="82" width="200" height="32" rx="8" fill="#84cc16"/>
+  <text x="70" y="103" fill="#1a2405" font-size="12.5" font-weight="700">Back up all (148)</text>
+  <rect x="252" y="82" width="150" height="32" rx="8" fill="#182214" stroke="#2c4a22"/>
+  <text x="276" y="103" fill="#b6c9a4" font-size="12.5">Restore latest</text>
+  <rect x="414" y="82" width="140" height="32" rx="8" fill="#182214" stroke="#2c4a22"/>
+  <text x="438" y="103" fill="#b6c9a4" font-size="12.5">Schedule</text>
+  <text x="576" y="102" fill="#6d7d5e" font-size="11.5">Next auto-backup in 2 h 14 m</text>
+  <rect x="770" y="82" width="150" height="32" rx="8" fill="#0f1a12" stroke="#2c4a22"/>
+  <text x="792" y="103" fill="#9fce8a" font-size="12.5">Sync: 3 targets</text>
+  <rect x="24" y="142" width="912" height="390" rx="10" fill="#111a10" stroke="#26331f"/>
+  <g font-size="12">
+    <rect x="40" y="158" width="500" height="26" rx="6" fill="#0a120b" stroke="#22301c"/>
+    <text x="54" y="175" fill="#5a6a4d" font-size="11.5">Filter games…</text>
+    <text x="560" y="175" fill="#5a6a4d" font-size="11.5">Sorted: last played</text>
+    <rect x="40" y="196" width="880" height="48" rx="8" fill="#101a12" stroke="#22301c"/>
+    <rect x="52" y="208" width="24" height="24" rx="6" fill="#2a3d1e"/>
+    <text x="58" y="225" fill="#a3e635" font-size="11" font-weight="700">ER</text>
+    <text x="88" y="217" fill="#e8f3dd" font-size="12.5" font-weight="600">Elden Ring</text>
+    <text x="88" y="234" fill="#67775a" font-size="11">3 saves · 42 MB · backed up 14 m ago · cloud: yes</text>
+    <rect x="838" y="208" width="70" height="24" rx="12" fill="#1e3a16"/>
+    <text x="851" y="224" fill="#a3e635" font-size="10.5" font-weight="700">AUTO</text>
+    <rect x="40" y="250" width="880" height="48" rx="8" fill="#101a12" stroke="#22301c"/>
+    <rect x="52" y="262" width="24" height="24" rx="6" fill="#26331f"/>
+    <text x="58" y="279" fill="#d9ecc9" font-size="11" font-weight="700">BG</text>
+    <text x="88" y="271" fill="#e8f3dd" font-size="12.5" font-weight="600">Baldur's Gate 3</text>
+    <text x="88" y="288" fill="#67775a" font-size="11">12 saves · 310 MB · backed up 1 h ago · cloud: yes</text>
+    <rect x="838" y="262" width="70" height="24" rx="12" fill="#3a2f12"/>
+    <text x="848" y="278" fill="#fbbf24" font-size="10.5" font-weight="700">PAUSED</text>
+    <rect x="40" y="304" width="880" height="48" rx="8" fill="#101a12" stroke="#22301c"/>
+    <rect x="52" y="316" width="24" height="24" rx="6" fill="#26331f"/>
+    <text x="58" y="333" fill="#d9ecc9" font-size="11" font-weight="700">SK</text>
+    <text x="88" y="325" fill="#e8f3dd" font-size="12.5" font-weight="600">Sekiro</text>
+    <text x="88" y="342" fill="#67775a" font-size="11">2 saves · 8 MB · backed up 3 d ago</text>
+    <rect x="40" y="358" width="880" height="48" rx="8" fill="#101a12" stroke="#22301c"/>
+    <rect x="52" y="370" width="24" height="24" rx="6" fill="#26331f"/>
+    <text x="58" y="387" fill="#d9ecc9" font-size="11" font-weight="700">MH</text>
+    <text x="88" y="379" fill="#e8f3dd" font-size="12.5" font-weight="600">Monster Hunter Wilds</text>
+    <text x="88" y="396" fill="#67775a" font-size="11">5 saves · 66 MB · backed up yesterday</text>
+    <rect x="40" y="412" width="880" height="48" rx="8" fill="#101a12" stroke="#22301c"/>
+    <rect x="52" y="424" width="24" height="24" rx="6" fill="#26331f"/>
+    <text x="58" y="441" fill="#d9ecc9" font-size="11" font-weight="700">ST</text>
+    <text x="88" y="433" fill="#e8f3dd" font-size="12.5" font-weight="600">Stardew Valley</text>
+    <text x="88" y="450" fill="#67775a" font-size="11">1 save · 3 MB · shared profile</text>
+    <text x="40" y="492" fill="#6d7d5e" font-size="11.5">148 games with saves · 6.2 GB stored · 4 rotated out today</text>
+    <text x="800" y="492" fill="#6d7d5e" font-size="11.5">Encryption: AES-256</text>
+  </g>
+  <rect x="24" y="544" width="912" height="0" fill="none"/>
+</svg>
