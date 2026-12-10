@@ -1,0 +1,39 @@
+name: Game not detected
+description: A title's saves are not found by the scan
+title: "[Manifest] <game name>"
+labels: ["game-not-detected"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game name + store
+      placeholder: Elden Ring (Steam)
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Save path pattern
+      description: Relative to %USERPROFILE%, wildcards welcome
+      placeholder: AppData/Roaming/EldenRing/<user>/ER0000.sl2
+    validations:
+      required: true
+  - type: dropdown
+    id: shape
+    attributes:
+      label: Save shape
+      options: [Single file, Directory, Multiple known files, Unknown]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 0.26.1
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Cloud-save interaction, unusual layout, per-user folders…
