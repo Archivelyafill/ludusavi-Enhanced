@@ -1,0 +1,14 @@
+target/
+*.pdb
+*.ilk
+
+# Local runtime
+config/
+store-local/
+key-vault/
+*.log
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
