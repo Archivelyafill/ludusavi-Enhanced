@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a trigger, target or UI change
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is missing or painful?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed behaviour
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Triggers, Store, Sync, Encryption, Restore, Manifest, UI, CLI, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: Failure modes you can think of
+      description: This is backup software — say what breaks if it fires twice, half-fails, or loses the key.
