@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General help
+    url: https://github.com/OWNER/ludusavi-Enhanced/discussions
+    about: Setup, sync targets, "did I lose my key" questions.
+  - name: Upstream ludusavi
+    url: https://github.com/mtkennerly/ludusavi/issues
+    about: Bugs that reproduce on vanilla 0.25.0.
+  - name: Manifest data
+    url: https://github.com/mtkennerly/ludusavi-manifest
+    about: Save-location data lives in the shared manifest project.
